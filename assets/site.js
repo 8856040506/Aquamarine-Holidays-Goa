@@ -1,0 +1,4 @@
+const WHATSAPP='919767067476';
+function toggleMenu(){document.querySelector('.navlinks')?.classList.toggle('open')}
+function bookingMessage(form){const d=new FormData(form);const msg=['Hello Aquamarine Holidays Goa, I would like to enquire about a stay.','Name: '+(d.get('name')||''),'Phone: '+(d.get('phone')||''),'Email: '+(d.get('email')||''),'Property: '+(d.get('property')||''),'Check-in: '+(d.get('checkin')||''),'Check-out: '+(d.get('checkout')||''),'Guests: '+(d.get('guests')||''),'Message: '+(d.get('message')||'')].join('\n');window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg),'_blank');return false}
+document.addEventListener('DOMContentLoaded',()=>{const p=location.pathname.split('/').filter(Boolean).pop()||'index.html';document.querySelectorAll('.navlinks a').forEach(a=>{if(a.getAttribute('href')===p)a.classList.add('active')});document.querySelectorAll('[data-year]').forEach(x=>x.textContent=new Date().getFullYear())});
