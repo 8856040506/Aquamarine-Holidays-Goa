@@ -28,3 +28,7 @@ The logo and `assets/hero-video.mp4` are local project assets. Property photogra
 - The contact form is currently a mailto-style form inherited from the initial design; connect a form backend before relying on online submissions.
 - Verify all prices, availability, contact information, payment instructions and property content before publishing.
 - The current source pages only expose full detailed amenity/food text for the Treebo/2BHK property page. Other property pages use the shared property specifications visible on the original homepage and the shared amenities text from the published property page; confirm any property-specific differences before launch.
+
+
+## Visual Theme Update
+The site uses a premium red, black and white palette. Hero banner wording is white. Property detail pages use monochrome line icons for amenities and nearby places, selected according to each item description.
